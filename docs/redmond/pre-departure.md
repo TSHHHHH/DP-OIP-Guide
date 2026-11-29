@@ -1,3 +1,16 @@
+<script setup>
+const packing = [
+  { label: 'Passport, visa and I-20', note: 'Keep them in your hand-carry bag. You need them at immigration.' },
+  { label: 'At least 2 adapters', note: 'The school does not provide them.' },
+  { label: 'At least 2 power strips per house', note: 'The school does not provide them.' },
+  { label: 'Clips and/or rubber bands', note: 'Useful to seal up your food & ingredients.' },
+  { label: 'Reusable bags and/or plastic bags', note: 'A bag at the grocery store can cost from a few cents up to 20 to 25 cents. You do not need trash bags: each accommodation gets a box that lasts the semester.' },
+  { label: 'Personal medication', note: 'Painkillers, fever and flu medicine, medicated plaster for bruises and sprains (Tiger Balm or similar), and burn aid.' },
+  { label: 'Chargers, power banks and cameras in your hand-carry', note: 'Any lithium-ion batteries must be hand-carried.' },
+  { label: 'Some USD cash', note: 'For Facebook Marketplace and second-hand items.' },
+]
+</script>
+
 # Pre-Departure Preparation
 
 ## Visa Application
@@ -34,11 +47,9 @@ Late check-in will incur a **USD $100 late fee per person**.
 
 ### Is there anything we should pack that may be hard to get in the States?
 
-- Make sure to bring at least 2 adapters and at least 2 power strips per house for your electronics, due to the lack of these utilities provided by the school.
-- Clips and/or rubber bands may be useful to bring to seal up your food & ingredients.
-- Bring reusable bags and/or plastic bags! If you have to get a bag at the grocery store, it can be anywhere from a few cents up to like 20 to 25 cents! Do not need to bring trash bags unless otherwise stated, each accommodation is given a box of trash bags that can last throughout the semester.
-- Bring your personal medication as necessary, painkillers, fever, flu, medicated plaster for bruises and sprains (Tiger Balm or anything related), and burn aid.
-- Any lithium-ion batteries must be hand-carried, so basically chargers and power banks, cameras, etc.
+Tick each item when it is in your bag.
+
+<Checklist id="redmond-packing" :items="packing" />
 
 ::: danger NO GO
 - **DO NOT** bring fresh food.

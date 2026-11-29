@@ -17,6 +17,12 @@ Tipping is a thing for dining (and quite a few other things).
 - Generally, 15% is enough. Some places might show the lowest default option to be 18% or even 20% or more.
 - **Just tip** if unsure, don't not tip unless the service was really terrible.
 
+### Tax and tip calculator
+
+Type the price. The calculator adds the Redmond sales tax and the tip, and splits the total between your group.
+
+<TipCalculator />
+
 ## People & Class
 
 - Americans like small talk. Just be nice and polite and you'll blend in.
@@ -27,6 +33,8 @@ Tipping is a thing for dining (and quite a few other things).
 - Don't max out your heater 24/7, they are not meant to do that and could get damaged.
 - Don't use the whole bathroom for showering, only the designated area is waterproof, the rest is not and will cause water damage.
 - When going out for the day, check the weather forecast beforehand! Just because it is hot when you leave the house doesn't mean it will be that way when you come back, so pack and dress accordingly. Night time can be extremely cold.
+
+<RedmondWeather />
 
 ## Safety & Health
 

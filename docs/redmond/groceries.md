@@ -1,4 +1,10 @@
-# Points of Interest & Grocery Shopping
+# Map, Places & Groceries
+
+## Map
+
+<ClientOnly>
+  <PlacesMap />
+</ClientOnly>
 
 ## Points of Interest
 
